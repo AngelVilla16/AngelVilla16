@@ -1,61 +1,34 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+# Hi, I'm Angel Villa 👋
 
-###
+Web developer from Ciudad Juárez, Mexico. I build web applications with **React, Next.js and TypeScript**, backed by Node.js and SQL databases (MySQL and PostgreSQL).
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=AngelVilla16.AngelVilla16&"  />
-</div>
+- 🎓 TSU in Multiplatform Software Development — UTCJ (2024–2026)
+- 📚 Currently studying Information Technology and Digital Innovation Engineering at UTCJ
+- 🧰 Also work with Astro, NestJS, Supabase, Git and Linux
+- 💼 Work experience with PHP, Vue and Laravel
+- 🌱 Currently learning C# and ASP.NET Core for backend development
+- 🌐 Portfolio: https://portfolio-teal-psi-70.vercel.app
+- 💬 Ask me about React, Next.js, TypeScript and building full-stack web apps
 
-###
+## 🛠️ Tech stack
 
-<h1 data-importer="text" align="center">Hi! I'm Angel</h1>
+**Frontend:** React · Next.js · TypeScript · Astro · Vue
+**Backend:** Node.js · NestJS · PHP · Laravel
+**Databases:** MySQL · PostgreSQL · Supabase
+**Tools:** Git · GitHub · Linux · Vercel
 
-###
+## 🚀 Featured projects
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+| Project | Description | Stack |
+| --- | --- | --- |
+| [MyTickets](https://github.com/AngelVilla16/MyTickets) | Personal work-ticket manager to track pending tasks | TypeScript |
+| [FinTrack](https://github.com/AngelVilla16/Fintrack-54) | Personal finance web application | TypeScript |
+| [Dentiq](https://github.com/AngelVilla16/Dentiq) | Web platform for dental appointment scheduling | Next.js |
+| [playbox](https://github.com/AngelVilla16/playbox) | Mobile app to review games you have played | TypeScript |
+| [Spectra-UI](https://github.com/AngelVilla16/Spectra-UI) | UI component project | TypeScript |
+| [portfolio](https://github.com/AngelVilla16/portfolio) | My personal portfolio website | HTML |
 
-###
+## 📫 Connect with me
 
-<p data-importer="text" align="left">I'm from Mexico<br><br>- 🔭 I’m working as full stack trainee<br>- 📚 I am an engineering student specializing in information technology and digital innovation.<br>- ⚡ In my free time I'm still learning about programming</p>
-
-###
-
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
-
-###
-
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-</div>
-
-###
-
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=AngelVilla16&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
+- LinkedIn: https://www.linkedin.com/in/angel-villa-a718463b9/
+- Portfolio: https://portfolio-teal-psi-70.vercel.app
