@@ -26,7 +26,7 @@ Web developer from Ciudad Juárez, Mexico. I build web applications with **React
 | [Dentiq](https://github.com/AngelVilla16/Dentiq) | Web platform for dental appointment scheduling | Next.js |
 | [playbox](https://github.com/AngelVilla16/playbox) | Mobile app to review games you have played | TypeScript |
 | [Spectra-UI](https://github.com/AngelVilla16/Spectra-UI) | UI component project | TypeScript |
-| [portfolio](https://github.com/AngelVilla16/portfolio) | My personal portfolio website | HTML |
+| [portfolio](https://portafolio-eight-rosy-82.vercel.app/) | My personal portfolio website | HTML |
 
 ## 📫 Connect with me
 
